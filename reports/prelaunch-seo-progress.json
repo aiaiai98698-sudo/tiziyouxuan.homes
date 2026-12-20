@@ -1,0 +1,26 @@
+{
+  "project": "梯子优选 (tiziyouxuan.homes)",
+  "spec": "上线前搜索引擎 SEO/GEO/AEO 基础设施初始化 V6.0 (2026-12-10)",
+  "siteUrl": "https://tiziyouxuan.homes",
+  "framework": "VitePress 1.6.4 + Vue 3.5 + Pagefind 1.6.0",
+  "packageManager": "npm (Node >= 20, .node-version=22)",
+  "buildCommand": "npm run build",
+  "outputDir": "docs/.vitepress/dist",
+  "indexableDefault": true,
+  "stage": "local-pass / awaiting-deployment",
+  "updatedAt": "2026-12-20",
+  "tracks": {
+    "trackA_content": "PASS",
+    "trackB_technicalSeo": "PASS",
+    "trackC_linksAndAssets": "PASS",
+    "trackD_deployReadiness": "PASS",
+    "onlineVerification": "awaiting-deployment",
+    "searchPlatformVerification": "awaiting-input"
+  },
+  "reusedFromV2": [
+    "reports/Preventive_SEO_Audit_Report.md",
+    "reports/site-url-inventory.csv",
+    "reports/site-content-depth-audit.csv",
+    "reports/preventive-seo-findings.json"
+  ]
+}

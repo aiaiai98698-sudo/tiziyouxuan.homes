@@ -1,0 +1,10 @@
+{
+  "checkedAt": "2026-12-20",
+  "method": "中文字符 4-gram 余弦相似度（无本地语义模型，未声称完成语义模型查重）",
+  "threshold": 0.85,
+  "intraSitePairsFlagged": [],
+  "crossSiteBodyCheck": {
+    "status": "not_executed",
+    "reason": "当前未提供其他自有站点的授权对照正文语料，仅完成规划层搜索意图边界分配。"
+  }
+}

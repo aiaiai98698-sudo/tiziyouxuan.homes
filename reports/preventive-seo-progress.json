@@ -1,0 +1,87 @@
+{
+  "project": "梯子优选 (tiziyouxuan.homes)",
+  "auditSpec": "高级预防性 SEO / GEO / AEO 全站审计 V2.0 (2026-12-10)",
+  "auditMode": "read_only",
+  "auditedAt": "2026-12-20T16:14:00+08:00",
+  "environment": {
+    "siteUrl": "https://tiziyouxuan.homes",
+    "framework": "VitePress 1.6.4 + Vue 3.5 + Pagefind 1.6.0",
+    "indexableDefault": true,
+    "localPreviewUrl": "http://localhost:4173",
+    "productionLive": false
+  },
+  "coverage": {
+    "staticHtmlPagesScanned": 70,
+    "sitemapUrls": 68,
+    "rssItems": 34,
+    "pagefindIndexedPages": 68,
+    "pagefindWords": 34249,
+    "liveHttpRoutesChecked": 13,
+    "browserInteractiveRoutesChecked": 8,
+    "viewportsVerified": [
+      "390x844",
+      "600x840",
+      "602x843",
+      "1280x800"
+    ]
+  },
+  "healthScore": {
+    "method": "内部执行完成度加权分（非搜索引擎官方评分）",
+    "dimensions": [
+      {
+        "name": "抓取 / 索引 / 规范化",
+        "weight": 25,
+        "evaluatedPct": 80,
+        "measuredScore": 95,
+        "note": "本地 dist 与 preview 通过；生产 HTTPS/CDN/WAF 未上线 NOT_RUN"
+      },
+      {
+        "name": "内容原创性与商业合规",
+        "weight": 20,
+        "evaluatedPct": 75,
+        "measuredScore": 96,
+        "note": "站内查重/披露/推广属性通过；跨站正文查重 NOT_RUN"
+      },
+      {
+        "name": "GEO / AEO 与内容完整性",
+        "weight": 20,
+        "evaluatedPct": 90,
+        "measuredScore": 97.5,
+        "note": "Answer-First/313 FAQ/静态可读通过；外部 AI 引用验证 BLOCKED"
+      },
+      {
+        "name": "事实证据及可信度",
+        "weight": 15,
+        "evaluatedPct": 85,
+        "measuredScore": 85,
+        "note": "无虚构数据且异常全披露；倍率/设备/退款/人工复核仍待补录"
+      },
+      {
+        "name": "Head / Schema / SERP",
+        "weight": 10,
+        "evaluatedPct": 100,
+        "measuredScore": 94,
+        "note": "Canonical/OG/FAQPage 零错位；18 页 description >120 字 WARN"
+      },
+      {
+        "name": "移动体验 / 性能 / 搜索 / 部署",
+        "weight": 10,
+        "evaluatedPct": 75,
+        "measuredScore": 83,
+        "note": "390px 零溢出、Pagefind 在线；含 2 条搜索去重/自比 WARN、602KB chunk WARN；CrUX/Lighthouse NOT_RUN"
+      }
+    ],
+    "provisionalNote": "生产部署与 Search Console 未接入，本报告为上线前本地候选产物暂定审计分。",
+    "weightedCoveragePct": 83.3,
+    "weightedMeasuredScore": 92.6
+  },
+  "statusCounts": {
+    "PASS": 28,
+    "WARN": 9,
+    "FAIL": 0,
+    "BLOCKED": 2,
+    "NOT_RUN": 5,
+    "NA": 1
+  },
+  "sourceFilesModified": 0
+}

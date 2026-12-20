@@ -1,0 +1,765 @@
+{
+  "generatedAt": "2026-12-20",
+  "methodology": "仅读取原表付款周期明确为月付的记录；同价同额度组额外要求排除四家历史档案、流量重置明确为每月、流量字段为明确整数GB。",
+  "samePriceAll": {
+    "totalMonthlyRows": 93,
+    "distinctBrands": 22,
+    "distinctPrices": 53,
+    "multiBrandGroupCount": 17,
+    "multiBrandRowCount": 57,
+    "groups": [
+      {
+        "priceCny": 15.0,
+        "planCount": 2,
+        "brandCount": 2,
+        "brandIds": [
+          "edgenova",
+          "kuaili"
+        ],
+        "planIds": [
+          "kuaili-p01",
+          "edgenova-p01"
+        ],
+        "hasHistorical": true,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 20.0,
+        "planCount": 6,
+        "brandCount": 6,
+        "brandIds": [
+          "ermaoyun",
+          "globalcloud",
+          "lingdongcloud",
+          "twilight",
+          "u1s1",
+          "yifanyun"
+        ],
+        "planIds": [
+          "twilight-p01",
+          "u1s1-p01",
+          "ermaoyun-p01",
+          "yifanyun-p01",
+          "globalcloud-p01",
+          "lingdongcloud-p01"
+        ],
+        "hasHistorical": true,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 24.0,
+        "planCount": 2,
+        "brandCount": 2,
+        "brandIds": [
+          "flashleap",
+          "invisible"
+        ],
+        "planIds": [
+          "invisible-p01",
+          "flashleap-p01"
+        ],
+        "hasHistorical": false,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 25.0,
+        "planCount": 7,
+        "brandCount": 7,
+        "brandIds": [
+          "civetnet",
+          "edgenova",
+          "firefly",
+          "flycat",
+          "guangsuyun",
+          "sogoyun",
+          "xingdaomeng"
+        ],
+        "planIds": [
+          "guangsuyun-p01",
+          "flycat-p01",
+          "xingdaomeng-p01",
+          "firefly-p01",
+          "civetnet-p01",
+          "sogoyun-p01",
+          "edgenova-p02"
+        ],
+        "hasHistorical": true,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 35.0,
+        "planCount": 2,
+        "brandCount": 2,
+        "brandIds": [
+          "kuaili",
+          "yifanyun"
+        ],
+        "planIds": [
+          "kuaili-p03",
+          "yifanyun-p02"
+        ],
+        "hasHistorical": false,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 40.0,
+        "planCount": 4,
+        "brandCount": 4,
+        "brandIds": [
+          "ermaoyun",
+          "globalcloud",
+          "twilight",
+          "u1s1"
+        ],
+        "planIds": [
+          "twilight-p02",
+          "u1s1-p02",
+          "ermaoyun-p02",
+          "globalcloud-p02"
+        ],
+        "hasHistorical": false,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 45.0,
+        "planCount": 4,
+        "brandCount": 4,
+        "brandIds": [
+          "civetnet",
+          "firefly",
+          "flycat",
+          "sogoyun"
+        ],
+        "planIds": [
+          "flycat-p02",
+          "firefly-p02",
+          "civetnet-p02",
+          "sogoyun-p02"
+        ],
+        "hasHistorical": false,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 50.0,
+        "planCount": 3,
+        "brandCount": 3,
+        "brandIds": [
+          "edgenova",
+          "lingdongcloud",
+          "xingdaomeng"
+        ],
+        "planIds": [
+          "xingdaomeng-p02",
+          "lingdongcloud-p02",
+          "edgenova-p03"
+        ],
+        "hasHistorical": true,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 70.0,
+        "planCount": 2,
+        "brandCount": 2,
+        "brandIds": [
+          "wavenet",
+          "xingdaomeng"
+        ],
+        "planIds": [
+          "xingdaomeng-p03",
+          "wavenet-p04"
+        ],
+        "hasHistorical": true,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 80.0,
+        "planCount": 2,
+        "brandCount": 2,
+        "brandIds": [
+          "ermaoyun",
+          "sogoyun"
+        ],
+        "planIds": [
+          "ermaoyun-p03",
+          "sogoyun-p03"
+        ],
+        "hasHistorical": false,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 85.0,
+        "planCount": 2,
+        "brandCount": 2,
+        "brandIds": [
+          "firefly",
+          "flycat"
+        ],
+        "planIds": [
+          "flycat-p03",
+          "firefly-p03"
+        ],
+        "hasHistorical": false,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 95.0,
+        "planCount": 2,
+        "brandCount": 2,
+        "brandIds": [
+          "kuaili",
+          "yifanyun"
+        ],
+        "planIds": [
+          "kuaili-p04",
+          "yifanyun-p04"
+        ],
+        "hasHistorical": false,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 100.0,
+        "planCount": 5,
+        "brandCount": 5,
+        "brandIds": [
+          "edgenova",
+          "globalcloud",
+          "lingdongcloud",
+          "twilight",
+          "u1s1"
+        ],
+        "planIds": [
+          "twilight-p03",
+          "u1s1-p03",
+          "globalcloud-p03",
+          "lingdongcloud-p03",
+          "edgenova-p04"
+        ],
+        "hasHistorical": true,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 150.0,
+        "planCount": 3,
+        "brandCount": 3,
+        "brandIds": [
+          "firefly",
+          "flycat",
+          "sogoyun"
+        ],
+        "planIds": [
+          "flycat-p04",
+          "firefly-p04",
+          "sogoyun-p04"
+        ],
+        "hasHistorical": false,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 180.0,
+        "planCount": 5,
+        "brandCount": 5,
+        "brandIds": [
+          "globalcloud",
+          "kuaili",
+          "lingdongcloud",
+          "twilight",
+          "u1s1"
+        ],
+        "planIds": [
+          "twilight-p04",
+          "u1s1-p04",
+          "kuaili-p05",
+          "globalcloud-p04",
+          "lingdongcloud-p04"
+        ],
+        "hasHistorical": true,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 200.0,
+        "planCount": 2,
+        "brandCount": 2,
+        "brandIds": [
+          "edgenova",
+          "wavenet"
+        ],
+        "planIds": [
+          "wavenet-p02",
+          "edgenova-p05"
+        ],
+        "hasHistorical": true,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 680.0,
+        "planCount": 4,
+        "brandCount": 4,
+        "brandIds": [
+          "globalcloud",
+          "guangsuyun",
+          "invisible",
+          "xingdaomeng"
+        ],
+        "planIds": [
+          "guangsuyun-p05",
+          "xingdaomeng-p05",
+          "invisible-p05",
+          "globalcloud-p05"
+        ],
+        "hasHistorical": false,
+        "hasCustomOrLimited": true
+      }
+    ]
+  },
+  "samePriceActive": {
+    "totalMonthlyRows": 78,
+    "distinctBrands": 19,
+    "distinctPrices": 48,
+    "multiBrandGroupCount": 13,
+    "multiBrandRowCount": 43,
+    "groups": [
+      {
+        "priceCny": 20.0,
+        "planCount": 5,
+        "brandCount": 5,
+        "brandIds": [
+          "ermaoyun",
+          "globalcloud",
+          "twilight",
+          "u1s1",
+          "yifanyun"
+        ],
+        "planIds": [
+          "twilight-p01",
+          "u1s1-p01",
+          "ermaoyun-p01",
+          "yifanyun-p01",
+          "globalcloud-p01"
+        ],
+        "hasHistorical": false,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 24.0,
+        "planCount": 2,
+        "brandCount": 2,
+        "brandIds": [
+          "flashleap",
+          "invisible"
+        ],
+        "planIds": [
+          "invisible-p01",
+          "flashleap-p01"
+        ],
+        "hasHistorical": false,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 25.0,
+        "planCount": 6,
+        "brandCount": 6,
+        "brandIds": [
+          "civetnet",
+          "firefly",
+          "flycat",
+          "guangsuyun",
+          "sogoyun",
+          "xingdaomeng"
+        ],
+        "planIds": [
+          "guangsuyun-p01",
+          "flycat-p01",
+          "xingdaomeng-p01",
+          "firefly-p01",
+          "civetnet-p01",
+          "sogoyun-p01"
+        ],
+        "hasHistorical": false,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 35.0,
+        "planCount": 2,
+        "brandCount": 2,
+        "brandIds": [
+          "kuaili",
+          "yifanyun"
+        ],
+        "planIds": [
+          "kuaili-p03",
+          "yifanyun-p02"
+        ],
+        "hasHistorical": false,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 40.0,
+        "planCount": 4,
+        "brandCount": 4,
+        "brandIds": [
+          "ermaoyun",
+          "globalcloud",
+          "twilight",
+          "u1s1"
+        ],
+        "planIds": [
+          "twilight-p02",
+          "u1s1-p02",
+          "ermaoyun-p02",
+          "globalcloud-p02"
+        ],
+        "hasHistorical": false,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 45.0,
+        "planCount": 4,
+        "brandCount": 4,
+        "brandIds": [
+          "civetnet",
+          "firefly",
+          "flycat",
+          "sogoyun"
+        ],
+        "planIds": [
+          "flycat-p02",
+          "firefly-p02",
+          "civetnet-p02",
+          "sogoyun-p02"
+        ],
+        "hasHistorical": false,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 80.0,
+        "planCount": 2,
+        "brandCount": 2,
+        "brandIds": [
+          "ermaoyun",
+          "sogoyun"
+        ],
+        "planIds": [
+          "ermaoyun-p03",
+          "sogoyun-p03"
+        ],
+        "hasHistorical": false,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 85.0,
+        "planCount": 2,
+        "brandCount": 2,
+        "brandIds": [
+          "firefly",
+          "flycat"
+        ],
+        "planIds": [
+          "flycat-p03",
+          "firefly-p03"
+        ],
+        "hasHistorical": false,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 95.0,
+        "planCount": 2,
+        "brandCount": 2,
+        "brandIds": [
+          "kuaili",
+          "yifanyun"
+        ],
+        "planIds": [
+          "kuaili-p04",
+          "yifanyun-p04"
+        ],
+        "hasHistorical": false,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 100.0,
+        "planCount": 3,
+        "brandCount": 3,
+        "brandIds": [
+          "globalcloud",
+          "twilight",
+          "u1s1"
+        ],
+        "planIds": [
+          "twilight-p03",
+          "u1s1-p03",
+          "globalcloud-p03"
+        ],
+        "hasHistorical": false,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 150.0,
+        "planCount": 3,
+        "brandCount": 3,
+        "brandIds": [
+          "firefly",
+          "flycat",
+          "sogoyun"
+        ],
+        "planIds": [
+          "flycat-p04",
+          "firefly-p04",
+          "sogoyun-p04"
+        ],
+        "hasHistorical": false,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 180.0,
+        "planCount": 4,
+        "brandCount": 4,
+        "brandIds": [
+          "globalcloud",
+          "kuaili",
+          "twilight",
+          "u1s1"
+        ],
+        "planIds": [
+          "twilight-p04",
+          "u1s1-p04",
+          "kuaili-p05",
+          "globalcloud-p04"
+        ],
+        "hasHistorical": false,
+        "hasCustomOrLimited": false
+      },
+      {
+        "priceCny": 680.0,
+        "planCount": 4,
+        "brandCount": 4,
+        "brandIds": [
+          "globalcloud",
+          "guangsuyun",
+          "invisible",
+          "xingdaomeng"
+        ],
+        "planIds": [
+          "guangsuyun-p05",
+          "xingdaomeng-p05",
+          "invisible-p05",
+          "globalcloud-p05"
+        ],
+        "hasHistorical": false,
+        "hasCustomOrLimited": true
+      }
+    ]
+  },
+  "samePriceSameQuotaActive": {
+    "groupCount": 9,
+    "rowCount": 27,
+    "groups": [
+      {
+        "priceCny": 20.0,
+        "quotaGb": 120,
+        "nominalPerGb": 0.1667,
+        "planCount": 3,
+        "brandCount": 3,
+        "brandIds": [
+          "globalcloud",
+          "twilight",
+          "u1s1"
+        ],
+        "brandNames": [
+          "暮光加速",
+          "U1S1",
+          "全球云"
+        ],
+        "planIds": [
+          "twilight-p01",
+          "u1s1-p01",
+          "globalcloud-p01"
+        ],
+        "hasCustom": false
+      },
+      {
+        "priceCny": 25.0,
+        "quotaGb": 150,
+        "nominalPerGb": 0.1667,
+        "planCount": 5,
+        "brandCount": 5,
+        "brandIds": [
+          "civetnet",
+          "firefly",
+          "flycat",
+          "sogoyun",
+          "xingdaomeng"
+        ],
+        "brandNames": [
+          "飞猫云",
+          "星岛梦",
+          "Firefly",
+          "灵猫网络",
+          "SOGO云"
+        ],
+        "planIds": [
+          "flycat-p01",
+          "xingdaomeng-p01",
+          "firefly-p01",
+          "civetnet-p01",
+          "sogoyun-p01"
+        ],
+        "hasCustom": false
+      },
+      {
+        "priceCny": 40.0,
+        "quotaGb": 300,
+        "nominalPerGb": 0.1333,
+        "planCount": 2,
+        "brandCount": 2,
+        "brandIds": [
+          "globalcloud",
+          "u1s1"
+        ],
+        "brandNames": [
+          "U1S1",
+          "全球云"
+        ],
+        "planIds": [
+          "u1s1-p02",
+          "globalcloud-p02"
+        ],
+        "hasCustom": false
+      },
+      {
+        "priceCny": 45.0,
+        "quotaGb": 300,
+        "nominalPerGb": 0.15,
+        "planCount": 3,
+        "brandCount": 3,
+        "brandIds": [
+          "civetnet",
+          "firefly",
+          "flycat"
+        ],
+        "brandNames": [
+          "飞猫云",
+          "Firefly",
+          "灵猫网络"
+        ],
+        "planIds": [
+          "flycat-p02",
+          "firefly-p02",
+          "civetnet-p02"
+        ],
+        "hasCustom": false
+      },
+      {
+        "priceCny": 85.0,
+        "quotaGb": 600,
+        "nominalPerGb": 0.1417,
+        "planCount": 2,
+        "brandCount": 2,
+        "brandIds": [
+          "firefly",
+          "flycat"
+        ],
+        "brandNames": [
+          "飞猫云",
+          "Firefly"
+        ],
+        "planIds": [
+          "flycat-p03",
+          "firefly-p03"
+        ],
+        "hasCustom": false
+      },
+      {
+        "priceCny": 100.0,
+        "quotaGb": 700,
+        "nominalPerGb": 0.1429,
+        "planCount": 3,
+        "brandCount": 3,
+        "brandIds": [
+          "globalcloud",
+          "twilight",
+          "u1s1"
+        ],
+        "brandNames": [
+          "暮光加速",
+          "U1S1",
+          "全球云"
+        ],
+        "planIds": [
+          "twilight-p03",
+          "u1s1-p03",
+          "globalcloud-p03"
+        ],
+        "hasCustom": false
+      },
+      {
+        "priceCny": 150.0,
+        "quotaGb": 1000,
+        "nominalPerGb": 0.15,
+        "planCount": 2,
+        "brandCount": 2,
+        "brandIds": [
+          "firefly",
+          "flycat"
+        ],
+        "brandNames": [
+          "飞猫云",
+          "Firefly"
+        ],
+        "planIds": [
+          "flycat-p04",
+          "firefly-p04"
+        ],
+        "hasCustom": false
+      },
+      {
+        "priceCny": 180.0,
+        "quotaGb": 1500,
+        "nominalPerGb": 0.12,
+        "planCount": 3,
+        "brandCount": 3,
+        "brandIds": [
+          "globalcloud",
+          "twilight",
+          "u1s1"
+        ],
+        "brandNames": [
+          "暮光加速",
+          "U1S1",
+          "全球云"
+        ],
+        "planIds": [
+          "twilight-p04",
+          "u1s1-p04",
+          "globalcloud-p04"
+        ],
+        "hasCustom": false
+      },
+      {
+        "priceCny": 680.0,
+        "quotaGb": 500,
+        "nominalPerGb": 1.36,
+        "planCount": 4,
+        "brandCount": 4,
+        "brandIds": [
+          "globalcloud",
+          "guangsuyun",
+          "invisible",
+          "xingdaomeng"
+        ],
+        "brandNames": [
+          "光速云",
+          "星岛梦",
+          "隐形人",
+          "全球云"
+        ],
+        "planIds": [
+          "guangsuyun-p05",
+          "xingdaomeng-p05",
+          "invisible-p05",
+          "globalcloud-p05"
+        ],
+        "hasCustom": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,742 @@
+{
+  "checkedAt": "2026-12-20",
+  "indexableMode": true,
+  "siteUrl": "https://tiziyouxuan.homes",
+  "tracks": {
+    "trackA_content": {
+      "status": "PASS",
+      "totalHtml": 70,
+      "totalHan": 218213,
+      "unparsedStars": 0,
+      "dupH2Count": 0
+    },
+    "trackB_technicalSeo": {
+      "status": "PASS",
+      "sitemapUrls": 68,
+      "faqTotal": 317,
+      "faqErrors": 0,
+      "canonicalErrors": 0,
+      "robotsErrors": 0
+    },
+    "trackC_linksAndAssets": {
+      "status": "PASS",
+      "brokenLinks": 0,
+      "missingWidthHeight": 0,
+      "affiliateErrors": 0
+    },
+    "trackD_deployReadiness": {
+      "status": "PASS",
+      "hasNodeVersion": true,
+      "hasHeaders": true,
+      "hasHtaccess": true,
+      "hasRss": true,
+      "pagefindZhCnPages": 68
+    }
+  },
+  "blockerCount": 0,
+  "warningCount": 0,
+  "blockers": [],
+  "warnings": [],
+  "urls": [
+    {
+      "url": "https://tiziyouxuan.homes/404.html",
+      "rel": "404.html",
+      "robots": "noindex,nofollow",
+      "canonicalOk": true,
+      "inSitemap": false,
+      "hanCount": 60,
+      "h2Count": 0,
+      "descLen": 36
+    },
+    {
+      "url": "https://tiziyouxuan.homes/about/",
+      "rel": "about/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 941,
+      "h2Count": 5,
+      "descLen": 69
+    },
+    {
+      "url": "https://tiziyouxuan.homes/ai/",
+      "rel": "ai/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 7070,
+      "h2Count": 4,
+      "descLen": 77
+    },
+    {
+      "url": "https://tiziyouxuan.homes/ai/short-drama/",
+      "rel": "ai/short-drama/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 5862,
+      "h2Count": 5,
+      "descLen": 78
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/breezenet/",
+      "rel": "brands/breezenet/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1449,
+      "h2Count": 9,
+      "descLen": 90
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/civetnet/",
+      "rel": "brands/civetnet/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1683,
+      "h2Count": 11,
+      "descLen": 97
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/dalaoyun/",
+      "rel": "brands/dalaoyun/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1406,
+      "h2Count": 8,
+      "descLen": 80
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/edgenova/",
+      "rel": "brands/edgenova/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1675,
+      "h2Count": 8,
+      "descLen": 117
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/ermaoyun/",
+      "rel": "brands/ermaoyun/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1631,
+      "h2Count": 11,
+      "descLen": 110
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/firefly/",
+      "rel": "brands/firefly/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1918,
+      "h2Count": 10,
+      "descLen": 99
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/flashleap/",
+      "rel": "brands/flashleap/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1390,
+      "h2Count": 10,
+      "descLen": 113
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/flycat/",
+      "rel": "brands/flycat/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1870,
+      "h2Count": 11,
+      "descLen": 116
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/globalcloud/",
+      "rel": "brands/globalcloud/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1840,
+      "h2Count": 11,
+      "descLen": 99
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/guangnianti/",
+      "rel": "brands/guangnianti/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1408,
+      "h2Count": 10,
+      "descLen": 78
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/guangsuyun/",
+      "rel": "brands/guangsuyun/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 8788,
+      "h2Count": 10,
+      "descLen": 113
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/huanqiuti/",
+      "rel": "brands/huanqiuti/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1360,
+      "h2Count": 8,
+      "descLen": 76
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/",
+      "rel": "brands/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 6285,
+      "h2Count": 7,
+      "descLen": 100
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/invisible/",
+      "rel": "brands/invisible/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1540,
+      "h2Count": 9,
+      "descLen": 114
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/jilianyun/",
+      "rel": "brands/jilianyun/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1434,
+      "h2Count": 10,
+      "descLen": 75
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/kexinyun/",
+      "rel": "brands/kexinyun/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1521,
+      "h2Count": 10,
+      "descLen": 76
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/kuaili/",
+      "rel": "brands/kuaili/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1562,
+      "h2Count": 11,
+      "descLen": 111
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/lingdongcloud/",
+      "rel": "brands/lingdongcloud/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 2124,
+      "h2Count": 8,
+      "descLen": 118
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/liulianyun/",
+      "rel": "brands/liulianyun/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1345,
+      "h2Count": 8,
+      "descLen": 73
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/roxi/",
+      "rel": "brands/roxi/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1289,
+      "h2Count": 8,
+      "descLen": 88
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/shandianshu/",
+      "rel": "brands/shandianshu/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1350,
+      "h2Count": 8,
+      "descLen": 76
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/shenxing/",
+      "rel": "brands/shenxing/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1391,
+      "h2Count": 8,
+      "descLen": 84
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/sogoyun/",
+      "rel": "brands/sogoyun/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1758,
+      "h2Count": 11,
+      "descLen": 74
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/speedworld/",
+      "rel": "brands/speedworld/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1451,
+      "h2Count": 10,
+      "descLen": 79
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/tiziyun/",
+      "rel": "brands/tiziyun/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1387,
+      "h2Count": 8,
+      "descLen": 80
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/twilight/",
+      "rel": "brands/twilight/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1705,
+      "h2Count": 10,
+      "descLen": 87
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/u1s1/",
+      "rel": "brands/u1s1/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1606,
+      "h2Count": 11,
+      "descLen": 112
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/wavenet/",
+      "rel": "brands/wavenet/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1988,
+      "h2Count": 8,
+      "descLen": 120
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/weitu/",
+      "rel": "brands/weitu/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1729,
+      "h2Count": 10,
+      "descLen": 101
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/worryfree/",
+      "rel": "brands/worryfree/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1474,
+      "h2Count": 9,
+      "descLen": 107
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/xiaoming-cloud/",
+      "rel": "brands/xiaoming-cloud/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1317,
+      "h2Count": 9,
+      "descLen": 114
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/xingdaomeng/",
+      "rel": "brands/xingdaomeng/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1809,
+      "h2Count": 11,
+      "descLen": 105
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/yifanyun/",
+      "rel": "brands/yifanyun/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1658,
+      "h2Count": 11,
+      "descLen": 96
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/yunjiexian/",
+      "rel": "brands/yunjiexian/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1386,
+      "h2Count": 8,
+      "descLen": 76
+    },
+    {
+      "url": "https://tiziyouxuan.homes/brands/yuzoucloud/",
+      "rel": "brands/yuzoucloud/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1567,
+      "h2Count": 10,
+      "descLen": 74
+    },
+    {
+      "url": "https://tiziyouxuan.homes/commercial-disclosure/",
+      "rel": "commercial-disclosure/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 896,
+      "h2Count": 4,
+      "descLen": 55
+    },
+    {
+      "url": "https://tiziyouxuan.homes/comparisons/alternatives/",
+      "rel": "comparisons/alternatives/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 8181,
+      "h2Count": 10,
+      "descLen": 107
+    },
+    {
+      "url": "https://tiziyouxuan.homes/comparisons/",
+      "rel": "comparisons/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 6415,
+      "h2Count": 6,
+      "descLen": 97
+    },
+    {
+      "url": "https://tiziyouxuan.homes/comparisons/monthly-20/",
+      "rel": "comparisons/monthly-20/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 5275,
+      "h2Count": 9,
+      "descLen": 113
+    },
+    {
+      "url": "https://tiziyouxuan.homes/comparisons/monthly-25/",
+      "rel": "comparisons/monthly-25/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 8192,
+      "h2Count": 11,
+      "descLen": 113
+    },
+    {
+      "url": "https://tiziyouxuan.homes/comparisons/monthly-40/",
+      "rel": "comparisons/monthly-40/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 5311,
+      "h2Count": 8,
+      "descLen": 66
+    },
+    {
+      "url": "https://tiziyouxuan.homes/comparisons/monthly-45/",
+      "rel": "comparisons/monthly-45/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 4952,
+      "h2Count": 9,
+      "descLen": 95
+    },
+    {
+      "url": "https://tiziyouxuan.homes/comparisons/same-price/",
+      "rel": "comparisons/same-price/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 6674,
+      "h2Count": 8,
+      "descLen": 83
+    },
+    {
+      "url": "https://tiziyouxuan.homes/comparisons/same-quota/",
+      "rel": "comparisons/same-quota/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 6804,
+      "h2Count": 10,
+      "descLen": 102
+    },
+    {
+      "url": "https://tiziyouxuan.homes/comparisons/value/",
+      "rel": "comparisons/value/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 6131,
+      "h2Count": 9,
+      "descLen": 67
+    },
+    {
+      "url": "https://tiziyouxuan.homes/data-sources/",
+      "rel": "data-sources/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 1765,
+      "h2Count": 6,
+      "descLen": 90
+    },
+    {
+      "url": "https://tiziyouxuan.homes/",
+      "rel": "index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 3772,
+      "h2Count": 5,
+      "descLen": 80
+    },
+    {
+      "url": "https://tiziyouxuan.homes/knowledge/clients/",
+      "rel": "knowledge/clients/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 3330,
+      "h2Count": 7,
+      "descLen": 77
+    },
+    {
+      "url": "https://tiziyouxuan.homes/research/",
+      "rel": "research/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 3381,
+      "h2Count": 8,
+      "descLen": 91
+    },
+    {
+      "url": "https://tiziyouxuan.homes/research/methodology/",
+      "rel": "research/methodology/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 3003,
+      "h2Count": 7,
+      "descLen": 69
+    },
+    {
+      "url": "https://tiziyouxuan.homes/resources/",
+      "rel": "resources/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 5262,
+      "h2Count": 3,
+      "descLen": 85
+    },
+    {
+      "url": "https://tiziyouxuan.homes/scenarios/ai/",
+      "rel": "scenarios/ai/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 7058,
+      "h2Count": 9,
+      "descLen": 115
+    },
+    {
+      "url": "https://tiziyouxuan.homes/scenarios/backup/",
+      "rel": "scenarios/backup/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 6369,
+      "h2Count": 6,
+      "descLen": 86
+    },
+    {
+      "url": "https://tiziyouxuan.homes/scenarios/",
+      "rel": "scenarios/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 6302,
+      "h2Count": 9,
+      "descLen": 108
+    },
+    {
+      "url": "https://tiziyouxuan.homes/scenarios/light-use/",
+      "rel": "scenarios/light-use/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 7597,
+      "h2Count": 9,
+      "descLen": 108
+    },
+    {
+      "url": "https://tiziyouxuan.homes/scenarios/multi-device/",
+      "rel": "scenarios/multi-device/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 8040,
+      "h2Count": 8,
+      "descLen": 113
+    },
+    {
+      "url": "https://tiziyouxuan.homes/scenarios/office/",
+      "rel": "scenarios/office/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 7817,
+      "h2Count": 8,
+      "descLen": 113
+    },
+    {
+      "url": "https://tiziyouxuan.homes/sitemap/",
+      "rel": "sitemap/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 259,
+      "h2Count": 3,
+      "descLen": 50
+    },
+    {
+      "url": "https://tiziyouxuan.homes/tools/alternative-finder/",
+      "rel": "tools/alternative-finder/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 430,
+      "h2Count": 0,
+      "descLen": 52
+    },
+    {
+      "url": "https://tiziyouxuan.homes/tools/compare/",
+      "rel": "tools/compare/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 5936,
+      "h2Count": 1,
+      "descLen": 60
+    },
+    {
+      "url": "https://tiziyouxuan.homes/tools/downgrade-calculator/",
+      "rel": "tools/downgrade-calculator/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 363,
+      "h2Count": 1,
+      "descLen": 57
+    },
+    {
+      "url": "https://tiziyouxuan.homes/tools/extra-traffic/",
+      "rel": "tools/extra-traffic/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 524,
+      "h2Count": 1,
+      "descLen": 59
+    },
+    {
+      "url": "https://tiziyouxuan.homes/tools/",
+      "rel": "tools/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 257,
+      "h2Count": 6,
+      "descLen": 57
+    },
+    {
+      "url": "https://tiziyouxuan.homes/tools/shortlist/",
+      "rel": "tools/shortlist/index.html",
+      "robots": "noindex,nofollow",
+      "canonicalOk": true,
+      "inSitemap": false,
+      "hanCount": 144,
+      "h2Count": 0,
+      "descLen": 49
+    },
+    {
+      "url": "https://tiziyouxuan.homes/tools/upgrade-calculator/",
+      "rel": "tools/upgrade-calculator/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 422,
+      "h2Count": 1,
+      "descLen": 52
+    },
+    {
+      "url": "https://tiziyouxuan.homes/upgrades/",
+      "rel": "upgrades/index.html",
+      "robots": "index,follow",
+      "canonicalOk": true,
+      "inSitemap": true,
+      "hanCount": 6324,
+      "h2Count": 8,
+      "descLen": 111
+    }
+  ]
+}

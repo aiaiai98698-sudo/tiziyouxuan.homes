@@ -1,0 +1,27 @@
+{
+  "updatedAt": "2026-12-20",
+  "policy": "不强行扩写工具/索引/品牌基础页；仅记录待人工核实的事实缺口与可选增强。",
+  "items": [
+    {
+      "id": "CRQ-001",
+      "scope": "231 条原始报价记录",
+      "priority": "P1",
+      "status": "pending_human_verification",
+      "task": "人工核实主推光速云（含 34/68/138 元母档案独有档与 AMM 折扣规则）及重点同价品牌的在售状态、实际倍率、设备并发上限与退款政策。"
+    },
+    {
+      "id": "CRQ-002",
+      "scope": "12 家零结构化报价表格品牌",
+      "priority": "P2",
+      "status": "mitigated_via_plan_hints",
+      "task": "已通过 data/plan-hints.json 独立呈现正文提及报价线索（不混入 231 条基准）；后续取得完整官方价格表后再迁入 data/plans.json。"
+    },
+    {
+      "id": "CRQ-003",
+      "scope": "跨站正文查重",
+      "priority": "P2",
+      "status": "not_run",
+      "task": "待用户提供其他自有站点授权正文语料后，运行扩展跨站查重并归档结果。"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" fill="none" role="img" aria-label="梯子优选 品牌研究封面">
+  <rect width="1200" height="630" fill="#F7F9FA" />
+  <rect x="64" y="64" width="1072" height="502" rx="16" fill="#FFFFFF" stroke="#DCE5E7" stroke-width="2" />
+  <rect x="116" y="128" width="96" height="6" fill="#13B8A6" />
+  <rect x="220" y="128" width="48" height="6" fill="#FF745F" />
+  <rect x="812" y="186" width="84" height="236" rx="10" fill="#DFF5F5" stroke="#13B8A6" stroke-width="2" />
+  <rect x="916" y="256" width="84" height="166" rx="10" fill="#FFE6DF" stroke="#FF745F" stroke-width="2" />
+  <line x1="780" y1="422" x2="1032" y2="422" stroke="#082D38" stroke-width="3" />
+  <text x="116" y="232" fill="#08796E" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="22" font-weight="700" letter-spacing="3">品牌研究档案</text>
+  <text x="116" y="310" fill="#082D38" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="52" font-weight="800">梯子优选</text>
+  <text x="116" y="370" fill="#64737A" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="26" font-weight="500">同样的预算，选得更明白。</text>
+  <text x="116" y="492" fill="#64737A" font-family="ui-monospace, monospace" font-size="20">tiziyouxuan.homes</text>
+</svg>

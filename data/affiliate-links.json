@@ -1,0 +1,20 @@
+{
+  "globalEnabled": true,
+  "disclosureText": "含推广链接，通过链接注册可能为本站带来佣金。",
+  "updatedAt": "2026-12-20",
+  "links": [
+    {
+      "brandId": "guangsuyun",
+      "brandName": "光速云",
+      "originalUrl": "https://sahude.gsyvipaff.com/#/?code=keqgvT5Y",
+      "couponCode": "AMM",
+      "sourceId": "src-01",
+      "linkType": "affiliate_registration",
+      "verificationStatus": "user_supplied",
+      "enabled": true,
+      "lastCheckedAt": null,
+      "placement": "primary_recommendation",
+      "disclosure": "含推广链接，通过链接注册可能为本站带来佣金。"
+    }
+  ]
+}

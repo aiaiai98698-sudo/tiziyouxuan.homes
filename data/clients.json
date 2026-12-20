@@ -1,0 +1,477 @@
+{
+  "updatedAt": "2026-12-20",
+  "platformRecordCount": 50,
+  "total": 28,
+  "clients": [
+    {
+      "order": 1,
+      "name": "Clash Verge Rev",
+      "clientId": "clash-verge-rev",
+      "platformsRaw": "Windows、macOS、Linux",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 24,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 2,
+      "name": "v2rayN",
+      "clientId": "v2rayn",
+      "platformsRaw": "Windows、macOS、Linux",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 25,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 3,
+      "name": "FlClash",
+      "clientId": "flclash",
+      "platformsRaw": "Windows、Android、macOS、Linux",
+      "platforms": [
+        "Windows",
+        "Android",
+        "macOS",
+        "Linux"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 26,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 4,
+      "name": "Clash Nyanpasu",
+      "clientId": "clash-nyanpasu",
+      "platformsRaw": "Windows、macOS、Linux",
+      "platforms": [
+        "Windows",
+        "macOS",
+        "Linux"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 27,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 5,
+      "name": "Hiddify",
+      "clientId": "hiddify",
+      "platformsRaw": "Windows、Android、iOS/iPadOS、macOS、Linux",
+      "platforms": [
+        "Windows",
+        "Android",
+        "iOS/iPadOS",
+        "macOS",
+        "Linux"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 28,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 6,
+      "name": "Karing",
+      "clientId": "karing",
+      "platformsRaw": "Windows、Android、iOS/iPadOS、macOS、Linux",
+      "platforms": [
+        "Windows",
+        "Android",
+        "iOS/iPadOS",
+        "macOS",
+        "Linux"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 29,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 7,
+      "name": "Clash Mi",
+      "clientId": "clash-mi",
+      "platformsRaw": "Windows、Android、iOS/iPadOS、macOS、Linux",
+      "platforms": [
+        "Windows",
+        "Android",
+        "iOS/iPadOS",
+        "macOS",
+        "Linux"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 30,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 8,
+      "name": "Clash Party",
+      "clientId": "clash-party",
+      "platformsRaw": "Windows（原资料）；macOS、Linux安装包需按发行版核对",
+      "platforms": [
+        "Windows"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 31,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 9,
+      "name": "v2rayNG",
+      "clientId": "v2rayng",
+      "platformsRaw": "Android",
+      "platforms": [
+        "Android"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 32,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 10,
+      "name": "Clash Meta for Android",
+      "clientId": "clash-meta-for-android",
+      "platformsRaw": "Android",
+      "platforms": [
+        "Android"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 33,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 11,
+      "name": "NekoBox for Android",
+      "clientId": "nekobox-android",
+      "platformsRaw": "Android",
+      "platforms": [
+        "Android"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 34,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 12,
+      "name": "sing-box for Android",
+      "clientId": "sing-box-android",
+      "platformsRaw": "Android",
+      "platforms": [
+        "Android"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 35,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 13,
+      "name": "Shadowrocket",
+      "clientId": "shadowrocket",
+      "platformsRaw": "iOS/iPadOS（原资料）；其他Apple设备以商店为准",
+      "platforms": [
+        "iOS/iPadOS"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 36,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 14,
+      "name": "Stash",
+      "clientId": "stash",
+      "platformsRaw": "iOS/iPadOS（原资料）；Apple TV等以商店为准",
+      "platforms": [
+        "iOS/iPadOS"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 37,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 15,
+      "name": "Quantumult X",
+      "clientId": "quantumult-x",
+      "platformsRaw": "iOS/iPadOS（原资料）；其他Apple设备以商店为准",
+      "platforms": [
+        "iOS/iPadOS"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 38,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 16,
+      "name": "Surge 5",
+      "clientId": "surge-ios",
+      "platformsRaw": "iOS/iPadOS",
+      "platforms": [
+        "iOS/iPadOS"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 39,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 17,
+      "name": "sing-box for iOS",
+      "clientId": "sing-box-ios",
+      "platformsRaw": "iOS/iPadOS",
+      "platforms": [
+        "iOS/iPadOS"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 40,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 18,
+      "name": "Streisand",
+      "clientId": "streisand",
+      "platformsRaw": "iOS/iPadOS",
+      "platforms": [
+        "iOS/iPadOS"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 41,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 19,
+      "name": "Potatso",
+      "clientId": "potatso",
+      "platformsRaw": "iOS/iPadOS（原资料）",
+      "platforms": [
+        "iOS/iPadOS"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 42,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 20,
+      "name": "OneClick",
+      "clientId": "oneclick",
+      "platformsRaw": "iOS/iPadOS（原资料）；其他Apple设备以商店为准",
+      "platforms": [
+        "iOS/iPadOS"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 43,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 21,
+      "name": "Surge Mac",
+      "clientId": "surge-mac",
+      "platformsRaw": "macOS",
+      "platforms": [
+        "macOS"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 44,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 22,
+      "name": "sing-box for macOS",
+      "clientId": "sing-box-macos",
+      "platformsRaw": "macOS",
+      "platforms": [
+        "macOS"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 45,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 23,
+      "name": "v2rayA",
+      "clientId": "v2raya",
+      "platformsRaw": "Linux、部分路由与网关（原资料）；项目亦列Windows、macOS",
+      "platforms": [
+        "Linux",
+        "部分路由与网关"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 46,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 24,
+      "name": "sing-box for Desktop",
+      "clientId": "sing-box-desktop",
+      "platformsRaw": "Linux（原资料）；官方目录另列Windows",
+      "platforms": [
+        "Linux"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 47,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 25,
+      "name": "OpenClash",
+      "clientId": "openclash",
+      "platformsRaw": "OpenWrt",
+      "platforms": [
+        "OpenWrt"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 48,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 26,
+      "name": "PassWall2",
+      "clientId": "passwall2",
+      "platformsRaw": "OpenWrt",
+      "platforms": [
+        "OpenWrt"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 49,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 27,
+      "name": "Nikki",
+      "clientId": "nikki",
+      "platformsRaw": "OpenWrt",
+      "platforms": [
+        "OpenWrt"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 50,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    },
+    {
+      "order": 28,
+      "name": "HomeProxy",
+      "clientId": "homeproxy",
+      "platformsRaw": "OpenWrt/ImmortalWrt环境（具体固件需核实）",
+      "platforms": [
+        "OpenWrt/ImmortalWrt环境"
+      ],
+      "sourceId": "src-09",
+      "sourceLine": 51,
+      "verificationStatus": "user_supplied",
+      "officialUrl": null,
+      "kernel": null,
+      "protocolsRaw": null,
+      "pricingRaw": null
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "sourceId": "src-01",
+  "sourceFile": "主推光速云品牌信息.txt",
+  "specialtyPlans": [
+    {
+      "name": "轻量版",
+      "cycle": "年付",
+      "priceCny": 99,
+      "quotaGb": 69,
+      "reset": "每月",
+      "monthlyEquiv": 8.25,
+      "discount": "不打折",
+      "note": "年付折合8.25元/月，实际首次付款99元"
+    },
+    {
+      "name": "极速版",
+      "cycle": "月付",
+      "priceCny": 25,
+      "quotaGb": 168,
+      "reset": "每月",
+      "multiplier": 1.0,
+      "line": "全球IPLC（资料标注）",
+      "discount": "半年9折/年付8折/两年75折/三年7折（待核实）"
+    },
+    {
+      "name": "致敬斯诺克147永久套餐",
+      "cycle": "一次性付费",
+      "priceCny": 147,
+      "quotaGb": 247,
+      "reset": "一次性总量",
+      "discount": "不打折",
+      "note": "原文标注永久版，不代表永久运营承诺，非每月重置"
+    },
+    {
+      "name": "定制版",
+      "cycle": "月付",
+      "priceCny": 680,
+      "quotaGb": 500,
+      "reset": "每月",
+      "line": "按需独立部署（资料标注）",
+      "note": "带宽、专属IP、覆盖地区需一对一确认"
+    }
+  ],
+  "archiveOnlyPlansToVerify": [
+    {
+      "name": "流光版",
+      "cycle": "月付",
+      "priceCny": 34,
+      "quotaGb": 268,
+      "status": "仅见母档案，待核实在售状态"
+    },
+    {
+      "name": "量子版",
+      "cycle": "月付",
+      "priceCny": 68,
+      "quotaGb": 568,
+      "status": "仅见母档案，待核实在售状态"
+    },
+    {
+      "name": "无界版",
+      "cycle": "月付",
+      "priceCny": 138,
+      "quotaGb": 900,
+      "status": "仅见母档案，待核实在售状态"
+    }
+  ],
+  "couponCode": "AMM",
+  "affiliateUrl": "https://sahude.gsyvipaff.com/#/?code=keqgvT5Y",
+  "foundedYear": 2020,
+  "paymentMethods": [
+    "支付宝",
+    "微信",
+    "USDT"
+  ]
+}

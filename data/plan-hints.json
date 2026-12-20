@@ -1,0 +1,126 @@
+{
+  "updatedAt": "2026-12-20",
+  "methodology": "以下记录来自母档案正文摘要（仅针对结构化价格表格解析为 0 行的 12 家品牌），严格与 231 条原始表格基准分离，绝不计入同价分组、同额度分组或正式报价排行榜。",
+  "hints": [
+    {
+      "brandId": "dalaoyun",
+      "brandName": "大佬云",
+      "billingHint": "年付折算（非实际月付）",
+      "priceHint": "折合约 ¥5.6/月（实际年付总价未提供）",
+      "quotaHint": "60GB/月",
+      "verificationStatus": "text_hint_only",
+      "missingFields": ["实际年付总价", "完整套餐档位", "设备上限", "流量倍率", "退款条款"],
+      "sourceRef": "src-03 L668-797"
+    },
+    {
+      "brandId": "jilianyun",
+      "brandName": "极连云",
+      "billingHint": "月付",
+      "priceHint": "¥18/月",
+      "quotaHint": "100GB/月",
+      "verificationStatus": "text_hint_only",
+      "missingFields": ["完整套餐表", "设备上限", "流量倍率", "退款条款"],
+      "sourceRef": "src-03 L944-1070"
+    },
+    {
+      "brandId": "speedworld",
+      "brandName": "速界",
+      "billingHint": "月付",
+      "priceHint": "¥25/月",
+      "quotaHint": "150GB/月",
+      "verificationStatus": "text_hint_only",
+      "missingFields": ["完整套餐表", "设备上限", "流量倍率", "退款条款"],
+      "sourceRef": "src-03 L1071-1202"
+    },
+    {
+      "brandId": "guangnianti",
+      "brandName": "光年梯",
+      "billingHint": "月付",
+      "priceHint": "¥18/月",
+      "quotaHint": "110GB/月",
+      "verificationStatus": "text_hint_only",
+      "missingFields": ["完整套餐表", "设备上限", "流量倍率", "退款条款"],
+      "sourceRef": "src-03 L1648-1775"
+    },
+    {
+      "brandId": "yuzoucloud",
+      "brandName": "宇宙云",
+      "billingHint": "年付（历史档案）",
+      "priceHint": "历史 ¥96/年起",
+      "quotaHint": "月流量未知",
+      "verificationStatus": "historical",
+      "missingFields": ["月流量额度", "现行运营状态", "完整套餐表", "退款条款"],
+      "sourceRef": "src-03 L2786-2918"
+    },
+    {
+      "brandId": "kexinyun",
+      "brandName": "可信云",
+      "billingHint": "月付",
+      "priceHint": "¥25/月",
+      "quotaHint": "150GB/月",
+      "verificationStatus": "text_hint_only",
+      "missingFields": ["完整套餐表", "截图完整日期复核", "设备上限", "流量倍率", "退款条款"],
+      "sourceRef": "src-03 L3345-3472"
+    },
+    {
+      "brandId": "shandianshu",
+      "brandName": "闪电鼠",
+      "billingHint": "年付折算（非实际月付）",
+      "priceHint": "折合约 ¥5.6/月（实际年付总价未提供）",
+      "quotaHint": "60GB/月",
+      "verificationStatus": "text_hint_only",
+      "missingFields": ["实际年付总价", "季付优惠细则", "设备上限", "退款条款"],
+      "sourceRef": "src-03 L3757-3883"
+    },
+    {
+      "brandId": "yunjiexian",
+      "brandName": "云界线",
+      "billingHint": "年付折算（非实际月付）",
+      "priceHint": "折合约 ¥5.6/月（实际付款总额未提供）",
+      "quotaHint": "60GB/月",
+      "verificationStatus": "text_hint_only",
+      "missingFields": ["实际付款总额", "双入口归属核验", "设备上限", "退款条款"],
+      "sourceRef": "src-03 L3884-4011"
+    },
+    {
+      "brandId": "liulianyun",
+      "brandName": "榴莲云",
+      "billingHint": "年付折算（非实际月付）",
+      "priceHint": "折合约 ¥5.6/月（总价未知）",
+      "quotaHint": "60GB/月",
+      "verificationStatus": "text_hint_only",
+      "missingFields": ["实际总价", "协议类型", "客户端兼容", "退款条款"],
+      "sourceRef": "src-03 L4012-4138"
+    },
+    {
+      "brandId": "shenxing",
+      "brandName": "神行加速",
+      "billingHint": "年付折算（非实际月付）",
+      "priceHint": "折合约 ¥14/月（实际年付总额及月付未知）",
+      "quotaHint": "120GB/月",
+      "verificationStatus": "text_hint_only",
+      "missingFields": ["实际年付总额", "月付报价", "新客优惠规则", "退款条款"],
+      "sourceRef": "src-03 L4139-4264"
+    },
+    {
+      "brandId": "huanqiuti",
+      "brandName": "环球梯",
+      "billingHint": "年付折算（非实际月付）",
+      "priceHint": "折合约 ¥5.6/月（实际总价未提供）",
+      "quotaHint": "60GB/月",
+      "verificationStatus": "text_hint_only",
+      "missingFields": ["实际总价", "原始入口核对", "设备上限", "退款条款"],
+      "sourceRef": "src-03 L4265-4391"
+    },
+    {
+      "brandId": "tiziyun",
+      "brandName": "梯子云",
+      "billingHint": "年付折算（非实际月付）",
+      "priceHint": "折合约 ¥7.4/月（完整价表未给）",
+      "quotaHint": "60GB/月",
+      "verificationStatus": "text_hint_only",
+      "missingFields": ["实际年付总价", "完整价表", "设备上限", "退款条款"],
+      "sourceRef": "src-03 L4392-4523"
+    }
+  ]
+}
